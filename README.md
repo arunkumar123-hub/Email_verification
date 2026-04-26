@@ -1,0 +1,1 @@
+Mini project for email verification by otp.Nodemailer is used for sending OTP on gmail.User is verified untill he/she types correct otp.React protected routes are used to prevent unauthorised access.Tailwind css is used for styling.
